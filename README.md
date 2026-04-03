@@ -37,3 +37,10 @@ INSERT INTO pedidos (usuario_id, total) VALUES
 (1, 2700.00),
 (2, 200.00),
 (3, 2650.00);
+
+SELECT 
+    c.nome AS nome_cliente,
+    l.nome AS nome_livro
+FROM compras cp
+INNER JOIN clientes c ON cp.id_cliente = c.id
+INNER JOIN livros l ON cp.id_livro = l.id;
